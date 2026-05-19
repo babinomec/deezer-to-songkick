@@ -1,0 +1,11 @@
+[project]
+name = "deezer-to-songkick"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "requests",
+    "beautifulsoup4",
+]
+
+[project.scripts]
+deezer-to-songkick = "deezer_to_songkick:main"
